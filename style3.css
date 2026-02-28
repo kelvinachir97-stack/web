@@ -1,0 +1,234 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#navimg{
+    width: 60px;
+    height: 35px;
+    
+}
+body{
+    color: white;
+
+}
+nav{
+    display: flex;
+    flex-direction: row;
+}
+/* nav a{
+    display: flex;
+    justify-content: flex-end;
+   margin-left: 200px;
+    
+} */
+#uu{
+    background-color: #74C69D;
+    height: 100px;
+   
+}
+#uy{
+    margin-right: 50px;
+}
+#anchor{
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 50px;
+    text-decoration: none;
+    color: white;
+}
+#iii{
+    margin-left: 700px;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+  
+}
+#ijk{
+   
+    display: flex;
+    flex-direction: row;
+}
+#container{
+    margin-left: 90px;
+    margin-right: 60px;
+    display: flex;
+    flex-direction: row;
+    margin-top: 30px;
+}
+#welcome{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#shii{
+   display: flex;
+   /* justify-content: space-between; */
+   flex-direction: row;
+}
+#shii2{
+    margin-top: 30px;
+    margin-left: 50px;
+}
+#bb{
+    width: 120px;
+    height: 30px;
+    background-color: #fff;
+    color: rgb(39, 37, 37);
+    border: none;
+}
+#utru{
+   margin-left: 500px;
+}
+#bdx{
+    color: #74C69D;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#google{
+    display: flex;
+    justify-content: space-evenly;
+}
+#bo{
+    width: 100px;
+    height: 30px;
+    margin-left: 850px;
+    background-color: black;
+    color: #fff;
+    border: none;
+}
+#first{
+    display: flex;
+    justify-content: space-around;
+    color: black;
+}
+#bt{
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+}
+#top{
+    margin-top: 100px;
+}
+#jjn{
+    display: flex;
+}
+#txt{
+    color: white;
+}
+#second{
+    display: flex;
+    justify-content: space-around;
+    color: black;
+}
+#button{
+    color: black;
+    margin-top: 100px;
+}
+#bu{
+    width: 100px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border: none;
+    margin-top: 90px;
+}
+/* #kk{
+    margin-left: 400px;
+    display: flex;
+    justify-content: space-around;
+} */
+ #kaka{
+    margin-top: 70px;
+ }
+ #hdf{
+    color: #74C69D;
+    text-align: center;
+ }
+ #hms{
+    text-align: center;
+    color: black;
+ }
+ #uvk{
+    display: flex;
+    justify-content: space-around;
+ }
+ #wawa{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-left: 120px;
+ }
+ #diddy{
+    display: flex;
+    justify-content: space-between;
+    background-color: #74C69D;
+    height: 100px;
+    width: 1800px;
+ }
+ #fhd{
+    margin-top: 30px;
+ }
+ #hfgf{
+    margin-top: 30px;
+    margin-right: 20px;
+ }
+ #hhh{
+    text-align: center;
+    color: black;
+ }
+ #hhg{
+    color: black;
+    text-align: center;
+    text-transform: uppercase;
+ }
+ #shu{
+    display: flex;
+    flex-direction: row;
+    gap: 90px;
+    margin-left: 250px;
+ }
+ #ks{
+    border: none;
+    margin-left: 250px;
+ }
+ #jjk{
+    margin-left: 250px;
+ }
+ #oop{
+    width: 500px;
+    height: 40px;
+    border: 2px solid green;
+    background-color: #ccbfbf;
+    border-radius: 8px;
+ }
+
+#blzc{
+    color: black;
+    margin-left: 90px;
+}
+#oop2{
+    width: 500px;
+    height: 35px;
+    border: 2px solid green;
+    background-color: #ccbfbf;
+    border-radius: 8px;
+ }
+#oop3{
+    width: 500px;
+    height: 65px;
+    border: 2px solid green;
+    background-color: #ccbfbf;
+    border-radius: 8px;
+ }
+ #ll{
+    display: flex;
+    justify-content: space-around;
+ }
+ #ffd{
+     width: 500px;
+    height: 40px;
+    background-color: black;
+    color: #fff;
+    border-radius: 7px;
+ }
